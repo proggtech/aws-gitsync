@@ -1,0 +1,4 @@
+template-file-path: ec2-iam-automation.yaml
+parameters:
+  RepositoryBranch: main
+tags: {}
